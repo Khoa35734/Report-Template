@@ -1,0 +1,12 @@
+# MkDocs build & Python virtual environments
+site/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Temporary OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
